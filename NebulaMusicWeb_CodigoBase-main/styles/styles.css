@@ -1,0 +1,820 @@
+
+@import url('./globals.css');
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--bg-color-dark);
+    color: var(--text-color-dark);
+    font-family: "Quicksand", sans-serif;
+    line-height: 1.6;
+}
+
+nav{
+    height: 13vh;           
+    max-height: 100px;      
+    /*padding: 10px;*/
+}
+
+
+nav .logo{
+    margin-right: 50px;
+}
+
+nav .logo img{
+     height: 70px;
+     max-height: 100%;
+}
+
+nav a{
+    font-family: "Alan Sans", sans-serif;
+    color:  var(--nav-links);
+    text-decoration: none;
+    font-weight: 600;
+    /*transition: color 0.3s ease;*/
+}
+
+nav a:hover{
+    color: var(--highlight);
+}
+
+
+nav ul{
+    display: inline;
+}
+
+/* Elementos de la lista */
+nav li{
+    list-style-type: none;
+    display: inline;
+    margin-left: 20px;
+}
+
+
+header{
+    position: relative; 
+}
+
+header img{
+    z-index: 1;
+    width: 100%;
+    height: 30vh;
+    object-fit: cover;
+    object-position: top;
+}
+.principal img{
+    height: 85vh;
+    object-position: center;
+}
+
+header h1{
+    margin: 0;
+    z-index: 2;
+    position: absolute;
+    top: 30%;
+    left: 50px;
+    font-family: "Alan Sans", sans-serif;
+    width: 60%;
+    font-size: 4rem;
+}
+
+header span{
+    font-style: italic;
+    font-weight: 500;
+    color: var(--highlight);
+}
+
+#news{
+    margin-top: 30px;
+    padding: 20px;
+   /*display: inline;*/
+}
+
+
+article{
+    width: 30%;
+    min-width: 270px;
+    padding: 10px;
+}
+
+
+article img{
+    margin: auto;
+    width: 80%;
+    max-width: 300px;
+    aspect-ratio: 1 / 1; 
+    object-fit: cover;
+    display: block;
+    object-position: top;
+}
+
+article h3{
+    color: var(--highlight);
+    font-family: "Alan Sans", sans-serif;
+    font-weight: 700;
+    text-align: center;
+    margin: 15px 0px;
+}
+
+article p{ 
+    width: 90%;
+    display:block;
+    margin: auto;
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+.plans{
+    width: 80%;
+    display: block;
+    margin:auto;
+}
+
+.plan{
+    width: 30%;
+}
+
+.price{
+    font-size: 3.5em;
+    font-weight: 800;
+    color: var(--highlight);
+}
+
+.frecuency{
+    margin-left: 10px;
+    font-size: 0.75em;
+    font-style: italic;
+}
+
+footer{
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+
+.auth-container{
+    width: 100%;
+    padding: 30px 0px;
+}
+
+.auth-card{
+    background-color: #1c1a05;
+    width: 90%;
+    padding: 40px 25px;
+    border-radius: 20px;
+    max-width: 400px;
+    margin: 0 auto;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.4);
+}
+
+.form-logo{
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px auto;
+    display: block;
+}
+
+.form-header h3{
+    font-family: "Alan Sans", sans-serif;
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.form-subtitle{
+    font-size: 1rem;
+    color: var(--links-hover-dark);
+}
+
+.form-group{
+    margin-top: 20px;
+}
+
+.form-group label{
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"],
+input[type="tel"],
+input[type="date"]{
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #444;
+    background-color: #2a280a;
+    color: var(--text-color-dark);
+    font-family: "Quicksand", sans-serif;
+    box-sizing: border-box;
+}
+
+input:focus{
+    outline: none;
+    border: 1px solid var(--highlight);
+}
+
+input:required{
+    border-left: 4px solid var(--nav-links);
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary{
+    background-color: var(--nav-links);
+    color: #FFFFFF;
+}
+
+.btn-primary:hover{
+    background-color: var(--highlight);
+    color: #000000;
+}
+
+.btn-secondary{
+    background-color: transparent;
+    border: 1px solid var(--links-hover-dark);
+    color: var(--links-hover-dark);
+}
+
+.btn-secondary:hover{
+    background-color: var(--links-hover-dark);
+    color: #000000;
+}
+
+/* Contenedor de los radios */
+.radio-group{
+    margin-top: 10px;
+    display: flex;
+    gap: 20px;           /* espacio entre opciones */
+    flex-wrap: wrap;     /* evita que se rompa en móvil */
+    align-items: center;
+}
+
+/* Radio moderno */
+.radio-group input[type="radio"]{
+    accent-color: var(--highlight); /* color principal */
+    cursor: pointer;
+    transform: scale(1.1); /* ligeramente más grande */
+}
+
+/* Labels de radio */
+.radio-group label{
+    margin-right: 15px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+/* Hover visual */
+.radio-group label:hover{
+    color: var(--highlight);
+}
+
+
+/* =========================
+   SELECT (Cuenta)
+   ========================= */
+
+select{
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #444;
+    background-color: #2a280a;
+    color: var(--text-color-dark);
+    font-family: "Quicksand", sans-serif;
+    box-sizing: border-box;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* Focus consistente con tus inputs */
+select:focus{
+    outline: none;
+    border: 1px solid var(--highlight);
+    box-shadow: 0 0 6px rgba(255, 215, 0, 0.4);
+}
+
+/* apartir de 768px vas a aplicar estos estilos */
+@media (min-width: 768px){
+    .auth-container{
+        padding-top: 80px;
+    }
+
+    .auth-card{
+        max-width: 600px;
+    }
+
+}
+
+#menu-toggle{
+    display: none;
+}
+ 
+.menu-icon{
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.menu-icon span{
+    width: 25px;
+    height: 2px;
+    background-color: #FFFFFF;
+    transition: 0.3s ease;
+}
+
+.main-nav{ 
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);    
+}
+
+.main-nav ul{
+    display: flex;
+}
+
+.main-nav a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.main-nav a::after{
+content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background: linear-gradient(90deg, var(--nav-links), var(--highlight));
+    transition: width 0.3s ease;
+}
+
+.main-nav a:hover{
+    color: var(--nav-links);
+}
+
+.main-nav a:hover::after{
+    width: 100%;
+}
+
+.logo img{
+    height: 40px;
+}
+
+.hero{
+    position: relative;
+    height: 87vh;
+    max-height: calc(100vh - 100px);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 5px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.hero img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    filter: brightness(0.45);
+    object-fit: cover;
+    inset: 0;
+}
+
+.hero h1{
+    position: initial;
+    z-index: 2;
+    font-size: 4rem;
+    max-width: 900px;
+    padding: 0 20px;
+}
+
+.news-box{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 80px;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.card{
+    background-color: #1a1a2e ;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 300px;
+    max-width: 350px;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3{
+    padding: 20px 20px 10px 20px;
+    color: var(--nav-links);
+}
+
+.card p {
+    padding: 0 20px 20px 20px;
+    color: #ccc;
+    font-size: .95rem;
+}
+
+@media (max-width: 768px){
+    .hero{
+        height: 30vh;
+    }
+
+    .hero h1{
+        font-size: 2rem;
+    }
+
+    .menu-icon{
+        display: flex;
+    }
+
+    .nav-links{
+        position: absolute;
+        top: 80px;
+        right: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        padding: 30px 0;
+        background-color: rgba(10, 8, 20, 0.97);
+        transform: translateY(-150%);
+        transition: 0.3s ease;
+    }
+
+    #menu-toggle:checked ~ .nav-links{
+        transform: translateY(0);
+    }
+
+}
+
+/*Comunidad*/
+.community-section {
+    padding: 60px 5%;
+}
+
+.community-section h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    text-align: center;
+    color: var(--text-color-dark);
+ }
+
+.users-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.user-card {
+    background-color: #1a1a2e;
+    border-radius: 15px;
+    padding: 25px;
+    flex: 1 1 280px;
+    max-width: 340px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+    border: 1px solid rgba(141, 63, 209, 0.15);
+}
+
+.user-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(141, 63, 209, 0.5);
+}
+
+.user-card-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.user-avatar {
+    width: 55px;
+    height: 55px;
+     border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid rgba(141, 63, 209, 0.5);
+    background-color: #2a2a4a;
+}
+
+.user-info-header h3 {
+    margin: 0 0 3px 0;
+    font-size: 1rem;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.user-email {
+    font-size: 0.8rem;
+    color: #999;
+    margin: 0;
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.user-details p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+.user-details strong {
+    color: #ffffff;
+}
+
+.badge {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.badge-premium {
+    background-color: var(--nav-links, #8d3fd1);
+    color: #ffffff;
+}
+
+.badge-basica {
+    background-color: #2a2a4a;
+    color: #aaa;
+    border: 1px solid #444;
+}
+      
+/*play-music*/
+/*playlist hero*/
+.playlist-hero {
+    position: relative;
+    padding: 40px 5% 50px 5%;
+    background: linear-gradient(180deg, #6a0dad 0%, #3a006f 40%, #1a0030 70%, var(--bg-color-dark) 100%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.playlist-cover {
+    width: 180px;
+    height: 180px;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+}
+
+.playlist-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: var(--highlight, #c8ff00);
+    text-transform: uppercase;
+    margin: 10px 0 0 0;
+}
+
+.playlist-title {
+    font-size: clamp(2rem, 6vw, 4.5rem);
+    font-weight: 900;
+    color: #ffffff;
+    margin: 0;
+    line-height: 1.1;
+    font-family: "Alan Sans", sans-serif;
+}
+
+.playlist-description {
+    color: #ccc;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.playlist-meta {
+    color: #ccc;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.playlist-meta strong {
+    color: #ffffff;
+}
+
+/*playlist control*/
+.playlist-control {
+    padding: 25px 5%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-play {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: var(--highlight, #c8ff00);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    flex-shrink: 0;
+}
+
+.btn-play:hover {
+    transform: scale(1.08);
+    background-color: #d4ff33;
+}
+
+.btn-play svg {
+    width: 22px;
+    height: 22px;
+    fill: #000000;
+    margin-left: 3px;
+}
+
+.btn-icon {
+    width: auto;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    color: #aaa;
+    font-size: 1.3rem;
+    transition: color 0.2s ease;
+}
+
+.btn-icon:hover {
+    color: #ffffff;
+}
+
+/* tracklist*/
+.track-list {
+    padding: 0 5% 60px 5%;
+}
+
+.track-list-header {
+    display: grid;
+    grid-template-columns: 40px 1fr 1fr 200px 50px;
+    padding: 8px 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    margin-bottom: 10px;
+}
+
+.track-list-header span {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: #aaa;
+    text-transform: uppercase;
+}
+
+.track-list-header span:last-child {
+    text-align: right;
+}
+
+.track-row {
+    display: grid;
+    grid-template-columns: 40px 1fr 1fr 200px 50px;
+    align-items: center;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+
+.track-row:hover {
+    background-color: rgba(255,255,255,0.07);
+}
+
+.track-number {
+    color: #aaa;
+    font-size: 0.95rem;
+}
+
+.track-row:hover .track-number {
+    color: #ffffff;
+}
+
+.track-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.track-thumb {
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    object-fit: cover;
+    background-color: #2a2a4a;
+    flex-shrink: 0;
+}
+
+.track-name {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 0 0 2px 0;
+}
+
+.track-artist {
+    font-size: 0.82rem;
+    color: #aaa;
+    margin: 0;
+ }
+
+.track-album {
+    font-size: 0.85rem;
+    color: #aaa;
+}
+
+.track-date {
+    font-size: 0.85rem;
+    color: #aaa;
+}            
+
+.track-duration {
+    font-size: 0.85rem;
+    color: #aaa;
+    text-align: right;           
+}
+
+/*responsive*/
+@media (max-width: 768px) {
+    .playlist-cover {
+        width: 130px;
+        height: 130px;
+    }
+
+    .track-list-header {
+        grid-template-columns: 30px 1fr 50px;
+    }
+
+    .track-list-header .col-album,
+    .track-list-header .col-date {
+        display: none;
+    }
+
+    .track-row {
+        grid-template-columns: 30px 1fr 50px;
+    }
+
+    .track-album,.track-date {
+        display: none;
+    }
+}
